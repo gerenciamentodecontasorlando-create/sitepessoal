@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0f0d" />
+  <title>Dra. Francimeiry Maués | Emagrecimento com Acompanhamento Médico</title>
+  <meta name="description" content="Emagrecimento saudável com acompanhamento médico e abordagem moderna para saúde metabólica. Tirzepatida (Mounjaro) quando indicado clinicamente. Agende no WhatsApp." />
+  <style>
+    :root{
+      --bg:#0b0f0d;
+      --panel:#0f1512;
+      --panel-2:#101a15;
+      --text:#e9f2ed;
+      --muted:#b6c7bf;
+      --line:rgba(255,255,255,.08);
+      --green:#14b86a;
+      --green-2:#0ea85e;
+      --green-soft:rgba(20,184,106,.12);
+      --shadow: 0 18px 45px rgba(0,0,0,.45);
+      --radius: 18px;
+      --radius2: 26px;
+      --max: 1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(900px 380px at 15% 10%, rgba(20,184,106,.10), transparent 55%),
+        radial-gradient(700px 360px at 85% 15%, rgba(20,184,106,.08), transparent 55%),
+        radial-gradient(900px 600px at 50% 110%, rgba(20,184,106,.10), transparent 60%),
+        linear-gradient(180deg, #070a08, var(--bg));
+      overflow-x:hidden;
+    }
+
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(7,10,8,.55);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 230px;
+    }
+    .mark{
+      width:40px; height:40px;
+      border-radius:14px;
+      background: linear-gradient(145deg, rgba(20,184,106,.35), rgba(20,184,106,.08));
+      border:1px solid rgba(20,184,106,.35);
+      box-shadow: 0 10px 24px rgba(0,0,0,.35);
+      display:grid; place-items:center;
+    }
+    .mark svg{width:20px; height:20px; opacity:.95}
+    .brand strong{display:block; font-size:14px; letter-spacing:.2px}
+    .brand span{display:block; font-size:12px; color:var(--muted)}
+    .nav{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:center;
+    }
+    .chip{
+      font-size:12px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+      color:var(--muted);
+      transition:.2s;
+    }
+    .chip:hover{border-color: rgba(20,184,106,.35); color:var(--text); background: rgba(20,184,106,.06)}
+    .cta-mini{
+      display:flex; align-items:center; gap:10px; justify-content:flex-end;
+      min-width: 230px;
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:14px 16px;
+      border-radius: 14px;
+      border:1px solid rgba(20,184,106,.5);
+      background: linear-gradient(180deg, var(--green), var(--green-2));
+      color:#062011;
+      font-weight:800;
+      letter-spacing:.2px;
+      box-shadow: 0 14px 34px rgba(20,184,106,.20);
+      cursor:pointer;
+      transition: transform .12s ease, filter .12s ease, box-shadow .12s ease;
+      user-select:none;
+    }
+    .btn:hover{transform: translateY(-1px); filter:saturate(1.08); box-shadow: 0 18px 40px rgba(20,184,106,.24)}
+    .btn:active{transform: translateY(0px) scale(.99)}
+    .btn.secondary{
+      background: rgba(20,184,106,.10);
+      color: var(--text);
+      border-color: rgba(20,184,106,.35);
+      box-shadow:none;
+    }
+
+    .hero{
+      padding:42px 0 24px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+    }
+    .hero-main{
+      padding:28px;
+      position:relative;
+      overflow:hidden;
+      min-height: 350px;
+    }
+    .glow{
+      position:absolute; inset:auto -120px -140px auto;
+      width:480px; height:480px;
+      background: radial-gradient(circle at 30% 30%, rgba(20,184,106,.35), transparent 60%);
+      filter: blur(0px);
+      opacity:.9;
+      pointer-events:none;
+      transform: rotate(18deg);
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:8px 12px;
+      border-radius: 999px;
+      border:1px solid rgba(20,184,106,.35);
+      background: rgba(20,184,106,.08);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height:1.06;
+      letter-spacing:-.6px;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height:1.6;
+      max-width: 58ch;
+    }
+    .hero-actions{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top: 8px;
+    }
+    .trust{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size:12px;
+    }
+    .trust .dot{
+      width:6px; height:6px;
+      background: rgba(20,184,106,.85);
+      border-radius: 999px;
+      box-shadow: 0 0 0 4px rgba(20,184,106,.12);
+      margin-top: 5px;
+    }
+    .trust-item{display:flex; gap:10px; align-items:flex-start; max-width: 260px}
+
+    .hero-side{
+      padding:22px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      justify-content:space-between;
+      min-height: 350px;
+      border-radius: var(--radius2);
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-side:before{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(380px 220px at 30% 15%, rgba(20,184,106,.20), transparent 60%);
+      opacity:.9;
+      pointer-events:none;
+    }
+    .pro{
+      position:relative;
+      display:flex;
+      gap:14px;
+      align-items:center;
+      padding:14px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+    }
+    .avatar{
+      width:56px; height:56px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(20,184,106,.28), rgba(255,255,255,.04));
+      border: 1px solid rgba(20,184,106,.35);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+      box-shadow: 0 10px 24px rgba(0,0,0,.35);
+    }
+    .avatar svg{width:26px; height:26px; opacity:.95}
+    .pro h3{margin:0; font-size:16px; letter-spacing:-.2px}
+    .pro p{margin:4px 0 0; font-size:12px; color:var(--muted); line-height:1.4}
+    .list{
+      position:relative;
+      padding:14px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.14);
+    }
+    .list h4{margin:0 0 10px; font-size:13px; color:var(--muted); font-weight:700; letter-spacing:.3px; text-transform:uppercase}
+    .bullets{display:grid; gap:10px; margin:0; padding:0; list-style:none}
+    .bullets li{
+      display:flex; gap:10px; align-items:flex-start;
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .check{
+      width:18px; height:18px;
+      border-radius:6px;
+      border:1px solid rgba(20,184,106,.45);
+      background: rgba(20,184,106,.12);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+      margin-top:1px;
+    }
+    .check svg{width:12px; height:12px}
+    .mini-cta{
+      position:relative;
+      display:flex; gap:10px; align-items:center; justify-content:space-between;
+      padding:14px;
+      border-radius: var(--radius);
+      border:1px solid rgba(20,184,106,.28);
+      background: rgba(20,184,106,.08);
+    }
+    .mini-cta strong{font-size:13px}
+    .mini-cta span{display:block; font-size:12px; color:var(--muted); margin-top:3px}
+
+    section{padding:28px 0}
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom: 14px;
+    }
+    .section-head h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing:-.3px;
+    }
+    .section-head p{
+      margin:0;
+      color: var(--muted);
+      max-width: 62ch;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:14px;
+    }
+    .panel{
+      padding:18px;
+      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+      border:1px solid var(--line);
+      box-shadow: 0 12px 28px rgba(0,0,0,.25);
+    }
+    .panel h3{margin:0 0 8px; font-size:16px; letter-spacing:-.2px}
+    .panel p{margin:0; color:var(--muted); font-size:13px; line-height:1.65}
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size: 12px;
+      color: var(--muted);
+      padding:8px 10px;
+      border-radius: 999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+      margin-bottom: 10px;
+    }
+
+    .highlight{
+      background: linear-gradient(180deg, rgba(20,184,106,.12), rgba(20,184,106,.06));
+      border: 1px solid rgba(20,184,106,.28);
+      box-shadow: 0 16px 42px rgba(20,184,106,.10);
+      position:relative;
+      overflow:hidden;
+    }
+    .highlight:before{
+      content:"";
+      position:absolute; inset:-40px -80px auto auto;
+      width: 360px; height: 360px;
+      background: radial-gradient(circle at 30% 30%, rgba(20,184,106,.35), transparent 60%);
+      opacity:.85;
+      transform: rotate(20deg);
+      pointer-events:none;
+    }
+
+    .kpis{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .kpi{
+      padding:14px;
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.07);
+      background: rgba(0,0,0,.18);
+      position:relative;
+      overflow:hidden;
+    }
+    .kpi strong{display:block; font-size:14px}
+    .kpi span{display:block; color:var(--muted); font-size:12px; margin-top:6px; line-height:1.4}
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+
+    .callout{
+      padding:18px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(20,184,106,.28);
+      background: linear-gradient(180deg, rgba(20,184,106,.10), rgba(20,184,106,.06));
+    }
+    .callout h3{margin:0 0 8px; letter-spacing:-.2px}
+    .callout p{margin:0; color:var(--muted); line-height:1.7; font-size:14px}
+
+    .faq{
+      display:grid;
+      gap:10px;
+    }
+    details{
+      border-radius: var(--radius2);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+      padding: 14px 16px;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:800;
+      letter-spacing:-.2px;
+      list-style:none;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      outline:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    .caret{
+      width:18px; height:18px;
+      border-radius: 8px;
+      border:1px solid rgba(20,184,106,.35);
+      background: rgba(20,184,106,.08);
+      display:grid; place-items:center;
+      flex:0 0 auto;
+      transition: transform .15s ease;
+    }
+    details[open] .caret{transform: rotate(180deg)}
+    details p{margin:10px 0 0; color:var(--muted); line-height:1.7; font-size:14px}
+
+    .footer-cta{
+      padding: 28px 0 46px;
+    }
+    .final{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding: 18px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(20,184,106,.30);
+      background: linear-gradient(180deg, rgba(20,184,106,.12), rgba(0,0,0,.14));
+      box-shadow: 0 22px 52px rgba(0,0,0,.35);
+    }
+    .final h3{margin:0; font-size:18px; letter-spacing:-.3px}
+    .final p{margin:6px 0 0; color:var(--muted); line-height:1.65; font-size:14px; max-width: 70ch}
+    .footer{
+      border-top:1px solid var(--line);
+      padding: 18px 0 30px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .smallnote{
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+
+    /* Sticky WhatsApp (mobile first) */
+    .sticky-wa{
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 60;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding: 12px 14px;
+      border-radius: 999px;
+      border:1px solid rgba(20,184,106,.45);
+      background: rgba(8,12,10,.70);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 18px 40px rgba(0,0,0,.45);
+    }
+    .sticky-wa .bubble{
+      width:36px; height:36px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--green), var(--green-2));
+      display:grid; place-items:center;
+      color:#062011;
+      font-weight:900;
+    }
+    .sticky-wa strong{display:block; font-size:12px}
+    .sticky-wa span{display:block; font-size:11px; color:var(--muted); margin-top:1px}
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns: 1fr; }
+      .cta-mini{min-width:auto}
+      .brand{min-width:auto}
+      .kpis{grid-template-columns: 1fr; }
+      .grid-3{grid-template-columns: 1fr; }
+      .grid-2{grid-template-columns: 1fr; }
+      .two-col{grid-template-columns: 1fr; }
+      .nav{display:none;}
+    }
+    @media (max-width: 520px){
+      .hero-main{padding:22px}
+      .hero-side{padding:18px}
+      .btn{width:100%}
+      .final{flex-direction:column; align-items:flex-start}
+      .sticky-wa{left:16px; right:16px; justify-content:space-between}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Topbar -->
+  <header class="topbar" aria-label="Topo">
+    <div class="wrap">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5c4.7 0 8.5 3.8 8.5 8.5S16.7 19.5 12 19.5 3.5 15.7 3.5 11 7.3 2.5 12 2.5Z" stroke="rgba(233,242,237,.85)" stroke-width="1.2" opacity=".9"/>
+              <path d="M12 6.8v8.4M7.8 11h8.4" stroke="rgba(6,32,17,.95)" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Dra. Francimeiry Maués</strong>
+            <span>Saúde metabólica • Emagrecimento saudável</span>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Navegação">
+          <a class="chip" href="#beneficios">Benefícios</a>
+          <a class="chip" href="#transformacao">O que esperar</a>
+          <a class="chip" href="#indicacoes">Indicações</a>
+          <a class="chip" href="#diferenciais">Diferenciais</a>
+          <a class="chip" href="#faq">Dúvidas</a>
+        </nav>
+
+        <div class="cta-mini">
+          <a class="btn secondary" href="#contato" aria-label="Ir para agendamento">AGENDAR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="card hero-main">
+            <div class="glow" aria-hidden="true"></div>
+
+            <div class="badge" aria-label="Posicionamento">
+              <span aria-hidden="true">🩺</span>
+              Atendimento médico individualizado com foco em segurança e ciência
+            </div>
+
+            <h1>Emagrecimento com acompanhamento médico especializado</h1>
+            <p class="subtitle">
+              Tecnologia moderna, ciência e cuidado individualizado para transformar sua saúde e seu corpo.
+              <br />
+              <strong style="color:var(--text)">Tirzepatida (Mounjaro)</strong> é utilizada <strong style="color:var(--text)">quando indicada clinicamente</strong>, sempre com avaliação e monitoramento.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn" href="#contato" id="btnHero">
+                AGENDAR AVALIAÇÃO
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn secondary" href="#beneficios">Ver como funciona</a>
+            </div>
+
+            <div class="trust" aria-label="Pilares de confiança">
+              <div class="trust-item">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <div style="font-weight:800; color:var(--text);">Conduta baseada em evidências</div>
+                  <div style="margin-top:4px;">Decisões clínicas com foco em segurança e individualização.</div>
+                </div>
+              </div>
+              <div class="trust-item">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <div style="font-weight:800; color:var(--text);">Saúde metabólica em primeiro lugar</div>
+                  <div style="margin-top:4px;">Mais que estética: energia, glicemia, disposição e qualidade de vida.</div>
+                </div>
+              </div>
+              <div class="trust-item">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <div style="font-weight:800; color:var(--text);">Acompanhamento contínuo</div>
+                  <div style="margin-top:4px;">Monitoramento, ajustes e suporte na jornada de emagrecimento.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card hero-side" aria-label="Cartão da profissional">
+            <div class="pro">
+              <div class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 12.2c2.5 0 4.6-2.1 4.6-4.6S14.5 3 12 3 7.4 5.1 7.4 7.6s2.1 4.6 4.6 4.6Z" stroke="rgba(233,242,237,.9)" stroke-width="1.2"/>
+                  <path d="M4.2 21c1.6-4 4.6-6 7.8-6s6.2 2 7.8 6" stroke="rgba(233,242,237,.9)" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M18.7 9.6h2.8M20.1 8.2v2.8" stroke="rgba(6,32,17,.95)" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Dra. Francimeiry Maués</h3>
+                <p>
+                  Graduada em Enfermagem • Graduada em Medicina<br/>
+                  Especialista em Medicina de Família e Comunidade • Especialista em Clínica Médica<br/>
+                  Pós-graduanda em Ginecologia
+                </p>
+              </div>
+            </div>
+
+            <div class="list">
+              <h4>Áreas de atuação</h4>
+              <ul class="bullets">
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M6 12.5l3.2 3.2L18 6.9" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  Saúde metabólica e avaliação clínica completa
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M6 12.5l3.2 3.2L18 6.9" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  Emagrecimento saudável e resultados sustentáveis
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M6 12.5l3.2 3.2L18 6.9" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  Tratamento com tirzepatida (Mounjaro) quando indicado
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M6 12.5l3.2 3.2L18 6.9" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  Acompanhamento clínico individualizado e humanizado
+                </li>
+              </ul>
+            </div>
+
+            <div class="mini-cta" id="contato">
+              <div>
+                <strong>Agende sua avaliação</strong>
+                <span>WhatsApp: <b>91 99258-7137</b></span>
+              </div>
+              <a class="btn" href="#" id="btnWhatsTop" aria-label="Agendar avaliação no WhatsApp">AGENDAR</a>
+            </div>
+
+            <div class="smallnote">
+              Atendimento com avaliação clínica e decisão terapêutica individualizada. Medicamentos são prescritos quando indicados e com orientação médica.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Benefícios da tirzepatida (Mounjaro) — com acompanhamento médico</h2>
+            <p>
+              Quando indicada clinicamente, a tirzepatida pode ajudar a tratar a raiz do problema: apetite, metabolismo e saúde metabólica.
+              O tratamento deve ser sempre <strong>monitorado</strong> e <strong>individualizado</strong>.
+            </p>
+          </div>
+          <a class="chip" href="#contato">Quero avaliação</a>
+        </div>
+
+        <div class="panel highlight">
+          <div class="pill">Destaque principal • Benefícios à saúde</div>
+          <div class="grid-3" style="position:relative;">
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Perda de peso com ciência</h3>
+              <p>Auxilia na perda de peso significativa e progressiva, com foco em segurança e sustentabilidade.</p>
+            </div>
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Menos compulsão e mais controle</h3>
+              <p>Reduz compulsão alimentar, ajuda a controlar o apetite e pode diminuir a ansiedade alimentar.</p>
+            </div>
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Saúde metabólica</h3>
+              <p>Pode melhorar glicemia, reduzir resistência à insulina e favorecer um metabolismo mais eficiente.</p>
+            </div>
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Redução de gordura abdominal</h3>
+              <p>Ajuda a diminuir gordura abdominal e melhorar composição corporal em conjunto com hábitos saudáveis.</p>
+            </div>
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Perfil lipídico</h3>
+              <p>Pode melhorar colesterol e triglicerídeos conforme avaliação e acompanhamento clínico.</p>
+            </div>
+            <div class="panel" style="background:rgba(0,0,0,.18); border-color: rgba(255,255,255,.07);">
+              <h3>Energia, autoestima e disposição</h3>
+              <p>Mais energia e disposição no dia a dia, com impacto positivo na autoestima e qualidade de vida.</p>
+            </div>
+          </div>
+
+          <div class="kpis" aria-label="Pilares do tratamento">
+            <div class="kpi">
+              <strong>✅ Acompanhamento médico</strong>
+              <span>Monitoramento, metas e ajustes conforme resposta individual.</span>
+            </div>
+            <div class="kpi">
+              <strong>✅ Individualização</strong>
+              <span>Cada organismo responde de forma única — protocolo sob medida.</span>
+            </div>
+            <div class="kpi">
+              <strong>✅ Foco em saúde</strong>
+              <span>Não é só estética: metabolismo, glicemia e bem-estar geral.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformação -->
+    <section id="transformacao">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Transformação realista: o que esperar do tratamento</h2>
+            <p>
+              O plano é estruturado para resultados seguros e sustentáveis. A evolução é progressiva e depende de avaliação, adesão e resposta individual.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="pill">Resultados e expectativas</div>
+            <h3>Na prática, você pode notar:</h3>
+            <p>
+              • Redução de peso progressiva<br/>
+              • Menos fome e ansiedade alimentar<br/>
+              • Mudança do comportamento alimentar<br/>
+              • Resultados mais seguros e sustentáveis<br/>
+              • Acompanhamento contínuo e ajustes<br/>
+              • Tratamento individualizado (nada de “receita pronta”)
+            </p>
+            <p style="margin-top:12px;">
+              <strong style="color:var(--text)">Importante:</strong> cada paciente responde de forma única. Por isso a consulta é essencial para definir estratégia e metas reais.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Método premium, sem atalhos</div>
+            <h3>O protocolo é completo</h3>
+            <p>
+              Aqui o objetivo não é “emagrecer de qualquer jeito”. É tratar a saúde metabólica com ciência,
+              priorizando segurança, acompanhamento e manutenção do resultado.
+            </p>
+
+            <div class="callout" style="margin-top:12px;">
+              <h3>Posicionamento</h3>
+              <p>
+                <strong style="color:var(--text)">Seu emagrecimento deve ser tratado com ciência, segurança e acompanhamento médico de verdade.</strong><br/>
+                Não é apenas estética. É saúde, autoestima e qualidade de vida.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indicações e Contraindicações -->
+    <section id="indicacoes">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Indicações e contraindicações (com transparência e credibilidade)</h2>
+            <p>
+              A avaliação médica é indispensável para definir se o tratamento é indicado para você, com segurança.
+            </p>
+          </div>
+          <a class="chip" href="#contato">Agendar avaliação</a>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <div class="pill">Indicado para</div>
+            <h3>Perfis que podem se beneficiar</h3>
+            <p>
+              • Sobrepeso e obesidade<br/>
+              • Dificuldade para emagrecer<br/>
+              • Compulsão alimentar<br/>
+              • Resistência à insulina<br/>
+              • Pré-diabetes<br/>
+              • Diabetes tipo 2 (com avaliação)<br/>
+              • Pessoas que desejam emagrecer com segurança
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Não indicado para</div>
+            <h3>Quando é preciso cautela</h3>
+            <p>
+              • Gestantes<br/>
+              • Lactantes<br/>
+              • Histórico de pancreatite (sem avaliação)<br/>
+              • Câncer medular de tireoide<br/>
+              • Uso sem acompanhamento médico
+            </p>
+            <p style="margin-top:12px;">
+              <strong style="color:var(--text)">Sempre necessário avaliação clínica.</strong>
+              O objetivo é tratar com responsabilidade e segurança.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Por que tratar com a Dra. Francimeiry?</h2>
+            <p>
+              Um cuidado premium começa com formação sólida, visão completa do paciente e acompanhamento próximo.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <div class="pill">Formação e autoridade</div>
+            <h3>Base clínica robusta</h3>
+            <p>
+              Formação sólida em enfermagem e medicina, com especialização em Clínica Médica e Saúde da Família.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Visão completa</div>
+            <h3>Olhar 360° do paciente</h3>
+            <p>
+              Emagrecimento não é “só balança”. É metabolismo, rotina, emoções, exames e estratégia individual.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Humanização</div>
+            <h3>Acompanhamento próximo</h3>
+            <p>
+              Atendimento humanizado com monitoramento e evolução contínua — você não fica “solto” no processo.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Protocolo sob medida</div>
+            <h3>Individualização real</h3>
+            <p>
+              Protocolo individualizado, com metas possíveis e ajustes conforme resposta de cada organismo.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Ajuste de doses</div>
+            <h3>Segurança e precisão</h3>
+            <p>
+              Ajuste personalizado de doses quando indicado, com foco total em segurança e tolerabilidade.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div class="pill">Foco em saúde</div>
+            <h3>Resultados sustentáveis</h3>
+            <p>
+              O objetivo é manter o resultado com hábitos e acompanhamento — não “milagre” de curto prazo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Dúvidas frequentes</h2>
+            <p>Respostas diretas, sem enrolação — com foco em segurança e conduta médica responsável.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>
+              O tratamento é seguro?
+              <span class="caret" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10l5 5 5-5" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </summary>
+            <p>Sim, quando feito com <strong>acompanhamento médico</strong>, avaliação clínica e monitoramento contínuo.</p>
+          </details>
+
+          <details>
+            <summary>
+              Quanto peso posso perder?
+              <span class="caret" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10l5 5 5-5" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </summary>
+            <p>Varia de acordo com cada organismo, hábitos, saúde metabólica e adesão ao plano. A consulta define metas realistas.</p>
+          </details>
+
+          <details>
+            <summary>
+              Precisa de dieta?
+              <span class="caret" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10l5 5 5-5" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </summary>
+            <p>Sim. O tratamento é completo: medicação (quando indicada), alimentação, estratégia e acompanhamento.</p>
+          </details>
+
+          <details>
+            <summary>
+              Em quanto tempo vejo resultados?
+              <span class="caret" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10l5 5 5-5" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </summary>
+            <p>Muitas pessoas percebem mudanças nas primeiras semanas, mas a evolução é progressiva e individual.</p>
+          </details>
+
+          <details>
+            <summary>
+              O acompanhamento é contínuo?
+              <span class="caret" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10l5 5 5-5" stroke="rgba(233,242,237,.95)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </summary>
+            <p>Sim. Há monitoramento constante, ajustes e orientação para manter os resultados com segurança.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="footer-cta">
+      <div class="wrap">
+        <div class="final">
+          <div>
+            <h3>Pronto(a) pra começar do jeito certo?</h3>
+            <p>
+              Agende sua consulta e descubra se o tratamento com tirzepatida (Mounjaro) é indicado para o seu caso.
+              Atendimento médico com alto padrão, ciência e acompanhamento individualizado.
+            </p>
+          </div>
+          <a class="btn" href="#" id="btnWhatsBottom" aria-label="Agendar consulta agora no WhatsApp">AGENDAR CONSULTA AGORA</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" aria-label="Rodapé">
+      <div class="wrap">
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:flex-start; justify-content:space-between;">
+          <div>
+            <strong style="color:var(--text);">Dra. Francimeiry Maués</strong><br/>
+            <span>Saúde metabólica • Emagrecimento saudável • Acompanhamento clínico individualizado</span>
+          </div>
+          <div style="text-align:right; min-width: 220px;">
+            <strong style="color:var(--text);">Contato</strong><br/>
+            <span>WhatsApp: <b>91 99258-7137</b></span>
+          </div>
+        </div>
+
+        <div class="smallnote" style="margin-top:14px;">
+          <strong style="color:var(--text);">Aviso importante:</strong> Esta página tem finalidade informativa.
+          Medicamentos (incluindo tirzepatida) são utilizados <strong>apenas quando clinicamente indicados</strong> e com prescrição e acompanhamento médico.
+          Procure avaliação individualizada.
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Sticky WhatsApp button -->
+  <a class="sticky-wa" href="#" id="btnSticky" aria-label="Abrir WhatsApp para agendar">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div class="bubble" aria-hidden="true">WA</div>
+      <div>
+        <strong>Agendar no WhatsApp</strong>
+        <span>Resposta rápida</span>
+      </div>
+    </div>
+    <div style="opacity:.9;">→</div>
+  </a>
+
+  <script>
+    (function(){
+      const phone = "5591992587137"; // Brasil +55
+      const msg = "Olá doutora, gostaria de saber sobre o tratamento de emagrecimento com acompanhamento médico.";
+      const waLink = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
+
+      function goWhats(){
+        window.open(waLink, "_blank", "noopener,noreferrer");
+      }
+
+      // Bind buttons
+      const ids = ["btnWhatsTop","btnWhatsBottom","btnSticky"];
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if(el){
+          el.addEventListener("click", function(e){
+            e.preventDefault();
+            goWhats();
+          });
+        }
+      });
+
+      // Hero CTA scrolls to contact (already set), but keep conversion: second click also goes WA if user is already near bottom
+      const heroBtn = document.getElementById("btnHero");
+      if(heroBtn){
+        heroBtn.addEventListener("click", function(){
+          // no-op; anchor behavior is fine
+        });
+      }
+
+      // Smooth scroll for internal anchors
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener("click", (e)=>{
+          const href = a.getAttribute("href");
+          if(!href || href === "#") return;
+          const target = document.querySelector(href);
+          if(target){
+            e.preventDefault();
+            target.scrollIntoView({behavior:"smooth", block:"start"});
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
